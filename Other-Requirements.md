@@ -16,5 +16,7 @@ First and Second ones are required to fill them.
 ### Appendix C: To Be Determined List
 
 QA: Quality Assurance GitHub: www.Github.com
+
 Bootstrap: Library that helps to developers www.getbootstrap.com
+
 PC: Personal Computer
