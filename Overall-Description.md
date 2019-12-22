@@ -25,3 +25,7 @@ Project made only by fronted side. To deploy project we used GitHub Pages.
 In repository exist two documentations: Software Requirements and Developer’s Documentation. Also in website https://techsciencefest.github.io exist contact section where user can ask. Actually, website use UI and it is client oriented.
 
 In addition, we used user stories which made in www.easybacklog.com 
+
+### 2.7 Assumptions and Dependencies
+In future we plan to use Django Backend to sign up users in website.
+Add JavaScipt’s scripts to make website more attractive.
