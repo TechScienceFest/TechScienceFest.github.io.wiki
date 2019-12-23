@@ -29,4 +29,4 @@ In addition, we used user stories which made in www.easybacklog.com 
 ### 2.7 Assumptions and Dependencies
 In the future, we plan to use Django Backend to sign up users on the website.
 Add JavaScipt’s scripts to make the website more attractive.
-![img](https://github.com/TechScienceFest/TechScienceFest.github.io/blob/master/image_2019-11-11_18-02-06.png)
+![img](https://github.com/TechScienceFest/TechScienceFest.github.io/blob/master/img/diagram.png)
