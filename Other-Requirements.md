@@ -1,4 +1,4 @@
-Project must be in independent Gmail to have availability to share project to another developers.
+The project must be in independent Gmail to have availability to share the project with another developer.
 
 ### Appendix A: Glossary
 
@@ -6,7 +6,8 @@ Any acronyms and abbreviations have not been used.
 
 ### Appendix B: Analysis Models
 
-To connect with administration of Festival we used 4 forms:
+To connect with the administration of Festival we used 4 forms: 
+
 1.Email Address
 
 2.Name
