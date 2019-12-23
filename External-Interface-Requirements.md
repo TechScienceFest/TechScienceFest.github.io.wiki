@@ -1,11 +1,11 @@
 ### 3.1 User Interfaces
 The user interface is made like a ribbon divided into parts. Each part gives brief information about the festival for less user load. 
 The ribbon is divided into:
-About the festival - here are written the possibilities, description and goals.
-Schedule - there is the order of the event.
-Speakers - information and theme of those who will speak.
-Sponsors are organizations that have provided resources and assistance for the event.
-Contacts - ways to contact the organizers.
+1. About the festival - here are written the possibilities, description and goals.
+2. Schedule - there is the order of the event.
+3. Speakers - information and theme of those who will speak.
+4. Sponsors are organizations that have provided resources and assistance for the event.
+5. Contacts - ways to contact the organizers.
 
 ### 3.2 Hardware Interfaces
 Interface made by Bootstrap. The sections in navigation bar  connected by links in HTML file.  Connect with festival owner  and social media icons use links from another websites.
