@@ -13,9 +13,13 @@ Location shown by Google Map at the bottom of website.
 
 ### 3.3 Software Interfaces
 Bootstrap 4 - used to make website adaptive to all devices
+
 GitHub Pages - used to deploy project
+
 Google Map - used to show location
+
 Google Form - used to replace backend poll function
+
 ### 3.4 Communications Interfaces
  1. Get daily report from each team member
  2. Checking Git repository (including comments and issues)
